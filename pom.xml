@@ -158,7 +158,7 @@
                 </plugin>
                 <plugin>
                     <artifactId>maven-wrapper-plugin</artifactId>
-                    <version>3.3.4</version>
+                    <version>3.4.0</version>
                 </plugin>
             </plugins>
         </pluginManagement>
